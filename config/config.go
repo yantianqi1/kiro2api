@@ -8,12 +8,15 @@ import (
 // ModelMap 模型映射表
 // Kiro 0.8.0 官方支持的模型（直接透传）
 var ModelMap = map[string]string{
-	"auto":              "auto",
-	"claude-sonnet-4":   "claude-sonnet-4",
-	"claude-sonnet-4.5": "claude-sonnet-4.5",
-	"claude-haiku-4.5":  "claude-haiku-4.5",
-	"claude-opus-4.5":   "claude-opus-4.5",
-	"claude-opus-4.6":   "claude-opus-4.6",
+	"auto":                "auto",
+	"claude-sonnet-4":     "claude-sonnet-4",
+	"claude-sonnet-4.5":   "claude-sonnet-4.5",
+	"claude-haiku-4.5":    "claude-haiku-4.5",
+	"claude-opus-4.5":     "claude-opus-4.5",
+	"claude-opus-4.6":     "claude-opus-4.6",
+	"deepseek-v3.2":       "deepseek-v3.2",
+	"minimax-m2.1":        "minimax-m2.1",
+	"qwen3-coder-next":    "qwen3-coder-next",
 }
 
 // RefreshTokenURL 刷新token的URL (social方式)
